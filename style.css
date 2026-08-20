@@ -1,0 +1,78 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+nav ul li{
+    display: inline;  
+    margin: 10px;
+}
+
+.tax ul li a{
+    text-decoration: none;
+    color: white;
+    justify-content: space-between;
+
+}
+.tax{
+    display: flex;
+    background-color: blue;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding: 15px;
+}
+
+.tax ul li a:hover{
+    color: white;
+    text-transform: uppercase;
+}
+.list{
+     background-color: rgb(130, 22, 207);
+
+}
+.head{
+    display: flex;
+    margin-top: 40px;
+}
+.image img{
+    width: 400px;
+    height: 300px;
+}
+.joinusnowbutton{
+    padding: 5px;
+    background-color: blue;
+    border-radius: 25px;
+    color: white;
+}
+.head-text h1{
+text-transform: capitalize;
+
+}
+.head-text p{
+    width: 60%;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    word-spacing: 1;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.Aboutustext h1{
+    text-align: center;
+}
+.aboutus{
+    display: flex;
+    gap: 20px;
+}
+.aboutimg img{
+    width: 400px;
+    height: 250px;
+}
+.Services{
+    display: flex;
+    gap: 20px;
+}
+.Servicest h2{
+    text-align: center;
+}
